@@ -1,0 +1,22 @@
+name: CraftCrypt
+version: 1.0
+main: com.mindy.craftcrypt.CraftCryptPlugin
+api-version: '1.20'
+author: Mindy
+description: Encrypted messaging plugin with security analysis
+commands:
+  keygen:
+    description: Generate a keypair for the player
+    usage: /keygen
+  pubkey:
+    description: Show your public key
+    usage: /pubkey
+  encmsg:
+    description: Send an encrypted message
+    usage: /encmsg <player> <message>
+  inbox:
+    description: View message ids in your inbox
+    usage: /inbox
+  decmsg:
+    description: Decrypt a stored message by id
+    usage: /decmsg <id>
